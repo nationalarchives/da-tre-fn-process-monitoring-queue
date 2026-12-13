@@ -17,7 +17,7 @@ assembly / assemblyMergeStrategy := {
   case _                        => MergeStrategy.first
 }
 
-val jacksonVersion = "2.23.0"
+val jacksonVersion = "2.23.1"
 
 dependencyOverrides ++= Seq(
   "com.fasterxml.jackson.core" % "jackson-core",
